@@ -12,7 +12,7 @@ const Signup = () => {
         e.preventDefault()
 
         try {
-            const response = await axios.post('http://localhost:3000/api/v1/auth/signup', { name, email, password })
+            const response = await axios.post('https://todoappbackend-3.onrender.com/api/v1/auth/signup', { name, email, password })
             console.log(response.data)
             navigate('/login')
             setName('')

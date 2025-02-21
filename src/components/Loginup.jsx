@@ -11,7 +11,7 @@ const Loginup = () => {
         e.preventDefault()
 
         try {
-            const response = await axios.post('http://localhost:3000/api/v1/auth/login', { email, password })
+            const response = await axios.post('https://todoappbackend-3.onrender.com/api/v1/auth/login', { email, password })
             console.log(response.data)
 
             if (response.data.token) {

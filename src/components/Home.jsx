@@ -15,7 +15,7 @@ const Home = () => {
     try {
       const token = localStorage.getItem("token");
       await axios.post(
-        "http://localhost:3000/api/v1/task/addtask",
+        "https://todoappbackend-3.onrender.com/api/v1/task/addtask",
         { title, desc, completed },
         { headers: { Authorization: `Bearer ${token}` } }
       );
@@ -32,7 +32,7 @@ const Home = () => {
     try {
       const token = localStorage.getItem("token");
       const response = await axios.get(
-        "http://localhost:3000/api/v1/task/alltask",
+        "https://todoappbackend-3.onrender.com/api/v1/task/alltask",
         { headers: { Authorization: `Bearer ${token}` } }
       );
       setTasks(response.data.alltask);
@@ -48,7 +48,7 @@ const Home = () => {
   const handleDelete = async (id) => {
     try {
       const token = localStorage.getItem("token");
-      await axios.delete(`http://localhost:3000/api/v1/task/removetask/${id}`, {
+      await axios.delete(`https://todoappbackend-3.onrender.com/api/v1/task/removetask/${id}`, {
         headers: { Authorization: `Bearer ${token}` },
       });
       setTasks(tasks.filter((item) => item._id !== id));
@@ -61,7 +61,7 @@ const Home = () => {
     try {
       const token = localStorage.getItem("token");
       await axios.put(
-        `http://localhost:3000/api/v1/task/updatetask/${id}`,
+        `https://todoappbackend-3.onrender.com/api/v1/task/updatetask/${id}`,
         { completed: !currentStatus },
         { headers: { Authorization: `Bearer ${token}` } }
       );
@@ -80,7 +80,7 @@ const Home = () => {
     try {
       const token = localStorage.getItem("token");
       await axios.put(
-        `http://localhost:3000/api/v1/task/updatetask/${editTask._id}`,
+        `https://todoappbackend-3.onrender.com/api/v1/task/updatetask/${editTask._id}`,
         { title: editTask.title, desc: editTask.desc },
         { headers: { Authorization: `Bearer ${token}` } }
       );

@@ -129,7 +129,7 @@ const Home = () => {
         />
       </div>
 
-      <div className="w-full mt-8 bg-gray-800 p-6 rounded-lg shadow-lg">
+      <div className="w-full mt-8 bg-gray-800  rounded-lg shadow-lg pt-5">
         <h2 className="text-2xl font-semibold text-center mb-6">Your Tasks</h2>
         <ul className="mt-3 flex flex-row flex-wrap">
           {tasks
@@ -137,7 +137,7 @@ const Home = () => {
               task.title.toLowerCase().includes(searchQuery.toLowerCase())
             )
             .map((task) => (
-              <li key={task._id} className="w-full px-4 py-2">
+              <li key={task._id} className="w-full px-4 lg:w-[25%] md:w-[50%] py-4">
                 <div className="bg-gray-700 p-4 rounded-lg shadow-md">
                   <h3 className="text-lg font-semibold">{task.title}</h3>
                   <p className="text-gray-300">{task.desc}</p>
@@ -177,8 +177,8 @@ const Home = () => {
 
       
       {editTask && (
-        <div className="fixed inset-0 flex items-center justify-center bg-black bg-opacity-50">
-          <div className="bg-gray-800 p-6 rounded-lg shadow-lg">
+        <div className="fixed inset-0 flex items-center justify-center  bg-opacity-50 backdrop-blur-md bg-opacity-50 ">
+          <div className="bg-gray-800 sm:p-6 p-3 rounded-lg shadow-lg mx-3">
             <h2 className="text-2xl font-semibold text-center mb-6">Update Task</h2>
             <input
               type="text"

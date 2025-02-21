@@ -1,6 +1,7 @@
 import axios from "axios";
 import React, { useEffect, useState } from "react";
 
+
 const Home = () => {
   const [title, setTitle] = useState("");
   const [desc, setDesc] = useState("");
@@ -42,7 +43,7 @@ const Home = () => {
 
   useEffect(() => {
     fetchTasks();
-  }, []);
+  },[]);
 
   const handleDelete = async (id) => {
     try {

@@ -11,7 +11,7 @@ const Navbar = () => {
     } else {
       setIsLogin(false);
     }
-  }, []); 
+  },); 
 
   const handleLogout = () => {
     localStorage.removeItem("token");

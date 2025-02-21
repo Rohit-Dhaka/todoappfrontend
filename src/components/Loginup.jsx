@@ -26,40 +26,42 @@ const Loginup = () => {
     }
 
     return (
-        <section className="flex justify-center items-center h-screen bg-gray-950">
-            <form
-                onSubmit={handleSubmit}
-                className="bg-gray-900 shadow-lg rounded-lg p-8 w-96 flex flex-col gap-4 border border-gray-700"
-            >
-                <h2 className="text-2xl font-semibold text-center text-gray-300">
-                    Login
-                </h2>
-                <input
-                    type="email"
-                    placeholder="Email"
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    className="p-2 border rounded-md outline-none focus:ring-2 focus:ring-green-400 bg-gray-800 text-white placeholder-gray-400 transition duration-300"
-                />
-                <input
-                    type="password"
-                    placeholder="Password"
-                    value={password}
-                    onChange={(e) => setPassword(e.target.value)}
-                    className="p-2 border rounded-md outline-none focus:ring-2 focus:ring-green-400 bg-gray-800 text-white placeholder-gray-400 transition duration-300"
-                />
-                <input
-                    type="submit"
-                    value="Login"
-                    className="bg-green-500 text-white py-2 rounded-md cursor-pointer hover:bg-green-600 transition duration-300 shadow-md hover:shadow-green-500/50"
-                />
-                <p className="text-center text-gray-400">
-                    Don't have an account?{" "}
-                    <Link to="/" className="text-green-400 hover:underline hover:text-green-300 transition duration-300">
-                        Signup
-                    </Link>
-                </p>
-            </form>
+        <section className="h-screen bg-gray-950 flex items-center justify-center">
+            <div className="max-w-[1140px] mx-auto px-4 flex-grow flex items-center justify-center">
+                <form
+                    onSubmit={handleSubmit}
+                    className="bg-gray-900 shadow-lg rounded-lg p-6 sm:p-8 w-full sm:w-96 flex flex-col gap-4 border border-gray-700"
+                >
+                    <h2 className="text-2xl font-semibold text-center text-gray-300">
+                        Login
+                    </h2>
+                    <input
+                        type="email"
+                        placeholder="Email"
+                        value={email}
+                        onChange={(e) => setEmail(e.target.value)}
+                        className="p-2 border rounded-md outline-none focus:ring-2 focus:ring-white bg-gray-800 text-white placeholder-gray-400 transition duration-300"
+                    />
+                    <input
+                        type="password"
+                        placeholder="Password"
+                        value={password}
+                        onChange={(e) => setPassword(e.target.value)}
+                        className="p-2 border rounded-md outline-none focus:ring-2 focus:ring-white bg-gray-800 text-white placeholder-gray-400 transition duration-300"
+                    />
+                    <input
+                        type="submit"
+                        value="Login"
+                        className="bg-white text-gray-900 py-2 rounded-md cursor-pointer hover:bg-gray-200 transition duration-300"
+                    />
+                    <p className="text-center text-gray-400">
+                        Don't have an account?{" "}
+                        <Link to="/signup" className="text-white hover:underline">
+                            Signup
+                        </Link>
+                    </p>
+                </form>
+            </div>
         </section>
     )
 }
